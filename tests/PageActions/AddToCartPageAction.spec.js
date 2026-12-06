@@ -12,10 +12,10 @@ export class AddToCartAction extends AddToCartObject {
     }
 
     async addfirstproduct() {
-        await this.first_product.hover();
-        await this.addtocart.nth(0).click();
-        console.info("First Product Added");
-    }
+    await this.first_product.hover();
+    await this.first_addtocart.click();
+    console.info("First Product Added");
+}
 
     async clickcontinueshopping() {
         await this.continue_shopping.click();
@@ -23,10 +23,10 @@ export class AddToCartAction extends AddToCartObject {
     }
 
     async addsecondproduct() {
-        await this.second_product.hover();
-        await this.addtocart.nth(1).click();
-        console.info("Second Product Added");
-    }
+    await this.second_product.hover();
+    await this.second_addtocart.click();
+    console.info("Second Product Added");
+}
 
     async clickviewcart() {
         await this.view_cart.click();
